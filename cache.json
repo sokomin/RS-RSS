@@ -140,6 +140,16 @@
       "siteUrl": "https://www.youtube.com/channel/UCEogzcpaLym0m_sS-ekzKiA",
       "articles": [
         {
+          "id": "https://www.youtube.com/watch?v=5THkVWK_ICg",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=5THkVWK_ICg",
+          "publishedOn": "2026-11-29T06:14:59.000Z",
+          "wordCount": null,
+          "title": "【AION2】流行りのMMORPGやるパート１",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.youtube.com/watch?v=fDtfo3ubKu4",
           "author": null,
           "description": "",
