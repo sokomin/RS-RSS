@@ -2,10 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://sokomin.github.io/RS-RSS/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-11-29T07:09:17.388Z</updated>
+    <updated>2026-11-29T16:22:18.143Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://sokomin.github.io/RS-RSS/index.html"/>
     <link rel="self" href="https://sokomin.github.io/RS-RSS/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[いい加減にしないと・・貴様ら・・]]></title>
+        <id>https://plaza.rakuten.co.jp/motoshihu/diary/202611300000/</id>
+        <link href="https://plaza.rakuten.co.jp/motoshihu/diary/202611300000/"/>
+        <updated>2026-11-29T15:54:16.000Z</updated>
+        <summary type="html"><![CDATA[​​​​血の渇きに知識系の良OP付くのやめろ・・・使い道ないだろ・・・ﾃﾒｪ・・・ﾏｼﾞでいい加減にしないと・・・このｸｿｹﾞｰが・・・ｺ・・ｺﾛｓ・・ｺﾛｯｻｽ!!!!!許します！！！！！！！！]]></summary>
+        <author>
+            <name>雷神の弓</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[経験値3倍を経て]]></title>
+        <id>https://mitsurin32.blog.fc2.com/blog-entry-984.html</id>
+        <link href="https://mitsurin32.blog.fc2.com/blog-entry-984.html"/>
+        <updated>2026-11-29T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[通販サイトでブラックフライデーとかスーパーセールとかをやっていたのでいくつか購入しておきました届くのが楽しみですこんにちは　ミツリンです]]></summary>
+        <author>
+            <name>ミツリン</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[【AION2】流行りのMMORPGやるパート１]]></title>
         <id>https://www.youtube.com/watch?v=5THkVWK_ICg</id>
