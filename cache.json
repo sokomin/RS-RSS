@@ -101,6 +101,16 @@
       "siteUrl": "https://intothe.info",
       "articles": [
         {
+          "id": "https://intothe.info/?p=3943",
+          "author": "marsborn",
+          "description": "日本が今かつてないスピードで｢戦争ができる国｣へと舵を切ろうとしているという現実を、果たして日本人の何割くらいが直視しているのだろうか。 政策ベースでみても、高市政権発足から約1年、既にやったこととして、 ・防衛費のGDP比2%の前倒し達成・殺傷能力のある武器の輸出の原則解禁・国家情報局の発足・安保3文書改定の前倒しと有識者会議の設置 やろうとしていることとしては、...",
+          "link": "https://intothe.info/miscellaneous/2026-1/",
+          "publishedOn": "2026-12-01T14:44:37.000Z",
+          "wordCount": 1591,
+          "title": "2026-1",
+          "imageUrl": null
+        },
+        {
           "id": "https://intothe.info/?p=3893",
           "author": "marsborn",
           "description": "WoW22周年。個人的に、今年の周年をとても心待ちにしていた。 WoWのMountには特殊な機能を有するものが幾つかあって、その中でも最も有用なものの1つがいわゆるAuction House Mount。その名の通り標準でAuction...",
@@ -319,16 +329,6 @@
           "wordCount": 2509,
           "title": "早速、蠍指を使ってみる",
           "imageUrl": "https://image.space.rakuten.co.jp/d/strg/ctrl/9/f4235bddfae064193b01b3d1f59c27ec4e9e9d1f.73.9.9.3.png"
-        },
-        {
-          "id": "https://plaza.rakuten.co.jp/motoshihu/diary/202611030000/",
-          "author": "雷神の弓",
-          "description": "​​​​怒りのゴミ化により知識キャラが楽しくなくなってしまったので、最近は専ら物理キャラの強化に勤しんでおります。まず、弓専用の銀行不可シルバーメダルにマファスを付けて強化しました。資金不足で天上代が...",
-          "link": "https://plaza.rakuten.co.jp/motoshihu/diary/202611030000/",
-          "publishedOn": "2026-11-02T18:38:29.000Z",
-          "wordCount": 2508,
-          "title": "赤ダメを伸ばすのが趣味になってきた",
-          "imageUrl": "https://image.space.rakuten.co.jp/d/strg/ctrl/9/cf142800d0e26f6ca66a6869b1233dc4d9a9f4da.73.9.9.3.png"
         }
       ]
     },
@@ -860,6 +860,26 @@
       "siteUrl": "https://medaka1985.fc2.net/",
       "articles": [
         {
+          "id": "https://medaka1985.fc2.net/blog-entry-1620.html",
+          "author": "medaka1985",
+          "description": "こんばんは。もう1回！あ…(察し)。いつも読んで頂き、誠にありがとうございます。",
+          "link": "https://medaka1985.fc2.net/blog-entry-1620.html",
+          "publishedOn": "2026-12-02T18:27:32.000Z",
+          "wordCount": null,
+          "title": "400本で購入。",
+          "imageUrl": null
+        },
+        {
+          "id": "https://medaka1985.fc2.net/blog-entry-1619.html",
+          "author": "medaka1985",
+          "description": "こんばんは。少しだけ、伸びます(/・ω・)/。オッス！お願いしまーす！愛じゃよ、愛(*'▽')。いつも読んで頂き、誠にありがとうございます。",
+          "link": "https://medaka1985.fc2.net/blog-entry-1619.html",
+          "publishedOn": "2026-12-02T15:46:26.000Z",
+          "wordCount": null,
+          "title": "位相狩り。",
+          "imageUrl": null
+        },
+        {
           "id": "https://medaka1985.fc2.net/blog-entry-1618.html",
           "author": "medaka1985",
           "description": "こんばんは。UMUドロップです。熱い！メインシーフ、1930Lv突破です(*'▽')。いつも読んで頂き、誠にありがとうございます。",
@@ -1017,16 +1037,6 @@
           "publishedOn": "2026-11-03T17:34:53.000Z",
           "wordCount": null,
           "title": "祝日のホットタイム。",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medaka1985.fc2.net/blog-entry-1602.html",
-          "author": "medaka1985",
-          "description": "こんばんは。鏡タイムです。＼('ω')／ウオオオオオアアアーーーーッ！！！いつも読んで頂き、誠にありがとうございます。",
-          "link": "https://medaka1985.fc2.net/blog-entry-1602.html",
-          "publishedOn": "2026-11-02T16:47:35.000Z",
-          "wordCount": null,
-          "title": "鏡に挑戦。",
           "imageUrl": null
         }
       ]
