@@ -261,6 +261,16 @@
       "siteUrl": "https://plaza.rakuten.co.jp/motoshihu/",
       "articles": [
         {
+          "id": "https://plaza.rakuten.co.jp/motoshihu/diary/202612030000/",
+          "author": "雷神の弓",
+          "description": "超サイヤ人になって戦いました。",
+          "link": "https://plaza.rakuten.co.jp/motoshihu/diary/202612030000/",
+          "publishedOn": "2026-12-03T03:46:03.000Z",
+          "wordCount": 2489,
+          "title": "ほわちゃ～",
+          "imageUrl": "https://image.space.rakuten.co.jp/d/strg/ctrl/9/4c0027b767481ae81fe0472f3fb60acdeb9350c7.73.9.9.3.png"
+        },
+        {
           "id": "https://plaza.rakuten.co.jp/motoshihu/diary/202612010000/",
           "author": "雷神の弓",
           "description": "NPC称号を新規にいくつか貼付けして、天上代行をお願いして増幅を頑張りました。※狩り用の装備については、NPC称号の増幅は最大の一歩手前までで十分だと考えています。だって成功率5％を引こうとするのはコスパ...",
@@ -830,23 +840,7 @@
       "title": "曇りのち晴れ４８日",
       "feedUrl": "https://no55555.hatenablog.com/rss",
       "siteUrl": "https://no55555.hatenablog.com/",
-      "articles": [
-        {
-          "id": "hatenablog://entry/14729835035333816755",
-          "author": null,
-          "description": "(V)o￥o(V)\n \n　あっという間に秋になってしまいました。今年も残すところあと2か月くらいになってしまいましたね。どんどん寒くなってきたので風邪をひいたりしないように気を付けたいところです。\n　さて、自分のサマナーの装備が整って来て位相ダンジョンでもそれなりの効率で狩りをすることが出来るようになったのでせっかくだからと導き覚醒と水土覚醒をまた比較してみようかと思いました。比較するポイントは主に狩りとボス戦の2つです。\nそれぞれの覚醒の良いところ微妙なところ\n導き覚醒\n水土覚醒\n覚醒比較\n狩り\nボス戦\nまとめ\nそれぞれの覚醒の良いところ微妙なところ\n　最初に自分が考える導き覚醒と水土覚醒それぞれになった時の良いところと微妙なところを書いていこうかと思います。\n導き覚醒\n　召喚獣を3体召喚することができるのが最大の特徴なのがこの覚醒。ポイントを箇条書きにするとこんなのがあると思います。\n◆良いところ\n組み合わせを気にせず好きな召喚獣を3体召喚できる\n状況に応じて召喚獣を切り替えることで範囲攻撃重視、単体攻撃重視と柔軟に対応できる\n◆微妙なところ\n使用したい攻撃系のスキルが軒並み他覚醒のスキルのため消費SPが膨大になりがち\n魔法強打型で育成する場合グランドフィナーレがないと愛のオーラをONにしたときに魔法致命打が出てしまい火力が逆に落ちることがある\n水土覚醒\n　水土覚醒は範囲攻撃特化の覚醒になります。\n◆良いところ\n専用覚醒が持続系の攻撃スキルなのでお散歩狩りができる\nヘッジャーとスウェルファーの攻撃を両方当てることで追加ダメージが発生し火力を上げやすい\n愛のオーラを取得しなくても完成するため消費SPが少なくグランドフィナーレがなくても魔法強打型育成がやりやすい\n◆微妙なところ\n範囲特化なので単体の敵への攻撃は導きより苦手\n上記の理由により汎用性は導きより若干劣る\n覚醒比較…",
-          "link": "https://no55555.hatenablog.com/entry/2026/11/04/194858",
-          "publishedOn": "2026-11-04T10:48:58.000Z",
-          "wordCount": 381,
-          "title": "レッドストーン　サマナーの導き覚醒と水土覚醒をまたまた比較",
-          "enclosure": {
-            "url": "https://ogimage.blog.st-hatena.com/10328749687208070400/14729835035333816755/1793789338",
-            "type": "image/png",
-            "length": "0"
-          },
-          "imageUrl": "https://ogimage.blog.st-hatena.com/10328749687208070400/14729835035333816755/1793789338"
-        }
-      ]
+      "articles": []
     },
     {
       "title": "暗黒魔神眼のRS日記",
@@ -1018,26 +1012,6 @@
           "wordCount": 1113,
           "title": "PvP 結果。",
           "imageUrl": "https://blog-imgs-189.fc2.com/m/e/d/medaka1985/20261107004941034.png"
-        },
-        {
-          "id": "https://medaka1985.fc2.net/blog-entry-1604.html",
-          "author": "medaka1985",
-          "description": "こんばんは。おまけBOXです。ヌッ！？(普通です)。いつも読んで頂き、誠にありがとうございます。",
-          "link": "https://medaka1985.fc2.net/blog-entry-1604.html",
-          "publishedOn": "2026-11-04T15:40:54.000Z",
-          "wordCount": null,
-          "title": "おまけロト。",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medaka1985.fc2.net/blog-entry-1603.html",
-          "author": "medaka1985",
-          "description": "こんばんは。メインシーフ、1909Lv達成です(*'▽')。いつも読んで頂き、誠にありがとうございます。",
-          "link": "https://medaka1985.fc2.net/blog-entry-1603.html",
-          "publishedOn": "2026-11-03T17:34:53.000Z",
-          "wordCount": null,
-          "title": "祝日のホットタイム。",
-          "imageUrl": null
         }
       ]
     },
