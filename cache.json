@@ -18,6 +18,16 @@
       "siteUrl": "https://mitsurin32.blog.fc2.com/",
       "articles": [
         {
+          "id": "https://mitsurin32.blog.fc2.com/blog-entry-985.html",
+          "author": "ミツリン",
+          "description": "最近息子がよく食べます親としては食費は大変ですがやっぱり嬉しいですこんにちは　ミツリンです",
+          "link": "https://mitsurin32.blog.fc2.com/blog-entry-985.html",
+          "publishedOn": "2026-12-06T15:00:00.000Z",
+          "wordCount": 668,
+          "title": "超越スキルと欲張りレビットクリスタルについて",
+          "imageUrl": null
+        },
+        {
           "id": "https://mitsurin32.blog.fc2.com/blog-entry-984.html",
           "author": "ミツリン",
           "description": "通販サイトでブラックフライデーとかスーパーセールとかをやっていたのでいくつか購入しておきました届くのが楽しみですこんにちは　ミツリンです",
@@ -217,16 +227,6 @@
           "publishedOn": "2026-11-08T02:24:20.000Z",
           "wordCount": null,
           "title": "【REDSTONE】レッドストーン　ロイ日記　パート７２",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=i3KHnEipGZA",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=i3KHnEipGZA",
-          "publishedOn": "2026-11-07T13:58:00.000Z",
-          "wordCount": null,
-          "title": "【REDSTONE】レッドストーン　ロイ日記　パート７１",
           "imageUrl": null
         }
       ]
@@ -864,6 +864,16 @@
       "siteUrl": "https://medaka1985.fc2.net/",
       "articles": [
         {
+          "id": "https://medaka1985.fc2.net/blog-entry-1622.html",
+          "author": "medaka1985",
+          "description": "こんばんは。UMUドロップです。メインシーフ、1931Lv達成です(*'▽')。いつも読んで頂き、誠にありがとうございます。",
+          "link": "https://medaka1985.fc2.net/blog-entry-1622.html",
+          "publishedOn": "2026-12-06T13:39:04.000Z",
+          "wordCount": null,
+          "title": "日曜日。",
+          "imageUrl": null
+        },
+        {
           "id": "https://medaka1985.fc2.net/blog-entry-1621.html",
           "author": "medaka1985",
           "description": "こんばんは。いちごパフェさん、こんにちは。興隆寺にて。わんわんお！いつも読んで頂き、誠にありがとうございます。",
@@ -1012,26 +1022,6 @@
           "wordCount": null,
           "title": "位相PT。",
           "imageUrl": null
-        },
-        {
-          "id": "https://medaka1985.fc2.net/blog-entry-1606.html",
-          "author": "medaka1985",
-          "description": "こんばんは。こうやこうや星。いつも読んで頂き、誠にありがとうございます。",
-          "link": "https://medaka1985.fc2.net/blog-entry-1606.html",
-          "publishedOn": "2026-11-07T13:34:25.000Z",
-          "wordCount": null,
-          "title": "まんのう公園。",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medaka1985.fc2.net/blog-entry-1605.html",
-          "author": "medaka1985",
-          "description": "こんばんは。シーズンPASSの影響で参加が多いです。鬼の居ぬ間に…(笑)。いつも読んで頂き、誠にありがとうございます。",
-          "link": "https://medaka1985.fc2.net/blog-entry-1605.html",
-          "publishedOn": "2026-11-06T15:52:03.000Z",
-          "wordCount": 1113,
-          "title": "PvP 結果。",
-          "imageUrl": "https://blog-imgs-189.fc2.com/m/e/d/medaka1985/20261107004941034.png"
         }
       ]
     },

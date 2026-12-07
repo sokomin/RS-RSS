@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://sokomin.github.io/RS-RSS/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-07T01:03:26.030Z</updated>
+    <updated>2026-12-07T09:56:53.993Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://sokomin.github.io/RS-RSS/index.html"/>
     <link rel="self" href="https://sokomin.github.io/RS-RSS/feed.atom"/>
@@ -14,6 +14,26 @@
         <summary type="html"><![CDATA[先週、魔法強打率7％が２回も付いた血の渇きは武器最大+26でフィニッシュとなりました。本当は物理限界3％↑を付けたかったのですが、他部位に付けたどの武器最大よりも+26は数値が良いので、血の渇きはこのままに...]]></summary>
         <author>
             <name>雷神の弓</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[超越スキルと欲張りレビットクリスタルについて]]></title>
+        <id>https://mitsurin32.blog.fc2.com/blog-entry-985.html</id>
+        <link href="https://mitsurin32.blog.fc2.com/blog-entry-985.html"/>
+        <updated>2026-12-06T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[最近息子がよく食べます親としては食費は大変ですがやっぱり嬉しいですこんにちは　ミツリンです]]></summary>
+        <author>
+            <name>ミツリン</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[日曜日。]]></title>
+        <id>https://medaka1985.fc2.net/blog-entry-1622.html</id>
+        <link href="https://medaka1985.fc2.net/blog-entry-1622.html"/>
+        <updated>2026-12-06T13:39:04.000Z</updated>
+        <summary type="html"><![CDATA[こんばんは。UMUドロップです。メインシーフ、1931Lv達成です(*'▽')。いつも読んで頂き、誠にありがとうございます。]]></summary>
+        <author>
+            <name>medaka1985</name>
         </author>
     </entry>
     <entry>
@@ -396,35 +416,6 @@
         <updated>2026-11-08T02:24:20.000Z</updated>
         <author>
             <name>ロイ4世</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【REDSTONE】レッドストーン　ロイ日記　パート７１]]></title>
-        <id>https://www.youtube.com/watch?v=i3KHnEipGZA</id>
-        <link href="https://www.youtube.com/watch?v=i3KHnEipGZA"/>
-        <updated>2026-11-07T13:58:00.000Z</updated>
-        <author>
-            <name>ロイ4世</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[まんのう公園。]]></title>
-        <id>https://medaka1985.fc2.net/blog-entry-1606.html</id>
-        <link href="https://medaka1985.fc2.net/blog-entry-1606.html"/>
-        <updated>2026-11-07T13:34:25.000Z</updated>
-        <summary type="html"><![CDATA[こんばんは。こうやこうや星。いつも読んで頂き、誠にありがとうございます。]]></summary>
-        <author>
-            <name>medaka1985</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[PvP 結果。]]></title>
-        <id>https://medaka1985.fc2.net/blog-entry-1605.html</id>
-        <link href="https://medaka1985.fc2.net/blog-entry-1605.html"/>
-        <updated>2026-11-06T15:52:03.000Z</updated>
-        <summary type="html"><![CDATA[こんばんは。シーズンPASSの影響で参加が多いです。鬼の居ぬ間に…(笑)。いつも読んで頂き、誠にありがとうございます。]]></summary>
-        <author>
-            <name>medaka1985</name>
         </author>
     </entry>
     <entry>
