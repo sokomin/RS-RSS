@@ -198,16 +198,6 @@
           "wordCount": null,
           "title": "【REDSTONE】レッドストーン　ロイ日記　パート７４",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=xNBgwrpHsms",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=xNBgwrpHsms",
-          "publishedOn": "2026-11-09T07:38:44.000Z",
-          "wordCount": null,
-          "title": "【REDSTONE】レッドストーン　ロイ日記　パート７3",
-          "imageUrl": null
         }
       ]
     },
@@ -309,16 +299,6 @@
           "wordCount": 2507,
           "title": "毎週月曜は灼熱変換器と白異界の日",
           "imageUrl": "https://image.space.rakuten.co.jp/d/strg/ctrl/9/70aff66bf0fce4be4dcb1f988b0f9ec8332ff419.73.9.9.3.png"
-        },
-        {
-          "id": "https://plaza.rakuten.co.jp/motoshihu/diary/202611100000/",
-          "author": "雷神の弓",
-          "description": "​​​↑は1回増幅成功しました。↑2回ずつ増幅成功しました。↑はガイルートから2回増幅成功しました。この闘士コラプが何気に一番天上を消費したので、やらなきゃ良かったかも知れない・・orz（位相兵に既にカンスト...",
-          "link": "https://plaza.rakuten.co.jp/motoshihu/diary/202611100000/",
-          "publishedOn": "2026-11-09T17:48:34.000Z",
-          "wordCount": 2503,
-          "title": "天上代行をお願いした結果",
-          "imageUrl": "https://image.space.rakuten.co.jp/d/strg/ctrl/9/a32ae7a3804acea1f97ecf241c092d4e432196bb.73.9.9.3.png"
         }
       ]
     },
@@ -833,6 +813,16 @@
       "feedUrl": "https://medaka1985.fc2.net/?xml",
       "siteUrl": "https://medaka1985.fc2.net/",
       "articles": [
+        {
+          "id": "https://medaka1985.fc2.net/blog-entry-1623.html",
+          "author": "medaka1985",
+          "description": "こんばんは。おまけロトです。結果↓いつも読んで頂き、誠にありがとうございます。",
+          "link": "https://medaka1985.fc2.net/blog-entry-1623.html",
+          "publishedOn": "2026-12-08T16:45:13.000Z",
+          "wordCount": null,
+          "title": "マナBOX。",
+          "imageUrl": null
+        },
         {
           "id": "https://medaka1985.fc2.net/blog-entry-1622.html",
           "author": "medaka1985",
