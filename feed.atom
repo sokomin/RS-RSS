@@ -2,10 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://sokomin.github.io/RS-RSS/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-13T02:37:37.147Z</updated>
+    <updated>2026-12-13T16:41:03.933Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://sokomin.github.io/RS-RSS/index.html"/>
     <link rel="self" href="https://sokomin.github.io/RS-RSS/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[混み合うレイド、12月アプデ先行情報]]></title>
+        <id>https://mitsurin32.blog.fc2.com/blog-entry-986.html</id>
+        <link href="https://mitsurin32.blog.fc2.com/blog-entry-986.html"/>
+        <updated>2026-12-13T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[今週は雨の日が多く、だいぶ冷え込む日も多かったです体調を崩してしまった人もいらっしゃったと思います通勤電車では「急病人対応の為～」と言うアナウンスで遅延が発生する日も多かったですこんにちは　ミツリンです]]></summary>
+        <author>
+            <name>ミツリン</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[定期。]]></title>
+        <id>https://medaka1985.fc2.net/blog-entry-1625.html</id>
+        <link href="https://medaka1985.fc2.net/blog-entry-1625.html"/>
+        <updated>2026-12-13T13:38:08.000Z</updated>
+        <summary type="html"><![CDATA[こんばんは。メインシーフ、1932Lv達成です(*'▽')。いつも読んで頂き、誠にありがとうございます。]]></summary>
+        <author>
+            <name>medaka1985</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[禁欲倶楽部2。]]></title>
         <id>https://medaka1985.fc2.net/blog-entry-1624.html</id>
@@ -356,16 +376,6 @@
         <link href="https://medaka1985.fc2.net/blog-entry-1610.html"/>
         <updated>2026-11-15T07:10:31.000Z</updated>
         <summary type="html"><![CDATA[こんばんは。ラット位相です。未だにダブクリ型なので寄生状態です。早急に強打型に移行するつもりです(;´･ω･)。いつも読んで頂き、誠にありがとうございます。]]></summary>
-        <author>
-            <name>medaka1985</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ソケット変換。]]></title>
-        <id>https://medaka1985.fc2.net/blog-entry-1609.html</id>
-        <link href="https://medaka1985.fc2.net/blog-entry-1609.html"/>
-        <updated>2026-11-13T19:08:29.000Z</updated>
-        <summary type="html"><![CDATA[こんばんは。沼・・・。ほならね、自分でやってみなさいって話。いつも読んで頂き、誠にありがとうございます。]]></summary>
         <author>
             <name>medaka1985</name>
         </author>
