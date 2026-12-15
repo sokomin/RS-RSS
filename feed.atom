@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://sokomin.github.io/RS-RSS/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-15T03:27:10.689Z</updated>
+    <updated>2026-12-15T23:47:58.882Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://sokomin.github.io/RS-RSS/index.html"/>
     <link rel="self" href="https://sokomin.github.io/RS-RSS/feed.atom"/>
@@ -339,25 +339,6 @@
         <summary type="html"><![CDATA[こんばんは。キャーきょうこさまー。オッス！お願いしまーす！ぐぬぬ…。オッス！お願いしまーす！(デジャヴ)やったぁ(^^♪メインシーフ、1920Lv達成です(*'▽')。いつも読んで頂き、誠にありがとうございます。]]></summary>
         <author>
             <name>medaka1985</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【REDSTONE】レッドストーン　ロイ日記　パート７４]]></title>
-        <id>https://www.youtube.com/watch?v=6X3lBtnNH7M</id>
-        <link href="https://www.youtube.com/watch?v=6X3lBtnNH7M"/>
-        <updated>2026-11-16T09:53:36.000Z</updated>
-        <author>
-            <name>ロイ4世</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[毎週月曜は灼熱変換器と白異界の日]]></title>
-        <id>https://plaza.rakuten.co.jp/motoshihu/diary/202611160000/</id>
-        <link href="https://plaza.rakuten.co.jp/motoshihu/diary/202611160000/"/>
-        <updated>2026-11-16T04:18:14.000Z</updated>
-        <summary type="html"><![CDATA[​Lv2000キャラを7体持っている私にとって、月曜日はボーナス支給日みたいな感じですねｗ灼熱変換器と白異界が何個ずつもらえるかは、みなさんのご想像にお任せするとして、今週の装備強化の結果を載せていこうと...]]></summary>
-        <author>
-            <name>雷神の弓</name>
         </author>
     </entry>
     <entry>
