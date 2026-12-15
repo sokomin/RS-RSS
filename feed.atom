@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://sokomin.github.io/RS-RSS/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-14T06:58:11.480Z</updated>
+    <updated>2026-12-15T03:27:10.689Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://sokomin.github.io/RS-RSS/index.html"/>
     <link rel="self" href="https://sokomin.github.io/RS-RSS/feed.atom"/>
@@ -358,26 +358,6 @@
         <summary type="html"><![CDATA[​Lv2000キャラを7体持っている私にとって、月曜日はボーナス支給日みたいな感じですねｗ灼熱変換器と白異界が何個ずつもらえるかは、みなさんのご想像にお任せするとして、今週の装備強化の結果を載せていこうと...]]></summary>
         <author>
             <name>雷神の弓</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[友の復帰とレイドとバルシャーク]]></title>
-        <id>https://mitsurin32.blog.fc2.com/blog-entry-982.html</id>
-        <link href="https://mitsurin32.blog.fc2.com/blog-entry-982.html"/>
-        <updated>2026-11-15T15:00:00.000Z</updated>
-        <summary type="html"><![CDATA[先日左胸と左膝を痛めてしましましたその為駅前にある整形外科に久しぶりに行ってきましたこんにちは　ミツリンです]]></summary>
-        <author>
-            <name>ミツリン</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ラット位相レベル上げ。]]></title>
-        <id>https://medaka1985.fc2.net/blog-entry-1610.html</id>
-        <link href="https://medaka1985.fc2.net/blog-entry-1610.html"/>
-        <updated>2026-11-15T07:10:31.000Z</updated>
-        <summary type="html"><![CDATA[こんばんは。ラット位相です。未だにダブクリ型なので寄生状態です。早急に強打型に移行するつもりです(;´･ω･)。いつも読んで頂き、誠にありがとうございます。]]></summary>
-        <author>
-            <name>medaka1985</name>
         </author>
     </entry>
     <entry>
