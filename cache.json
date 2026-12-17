@@ -310,7 +310,18 @@
       "title": "のんびりまったり",
       "feedUrl": "http://frogkigurumi.blog59.fc2.com/?xml",
       "siteUrl": "http://frogkigurumi.blog59.fc2.com/",
-      "articles": []
+      "articles": [
+        {
+          "id": "http://frogkigurumi.blog59.fc2.com/blog-entry-1333.html",
+          "author": "クレリューフ",
+          "description": "新規位相征服者「楽園を照らす者ラリカ」→　◎今年最後のアップデートはこの1点のみとなっています。",
+          "link": "http://frogkigurumi.blog59.fc2.com/blog-entry-1333.html",
+          "publishedOn": "2026-12-17T10:48:06.000Z",
+          "wordCount": 688,
+          "title": "12月アップデート",
+          "imageUrl": null
+        }
+      ]
     },
     {
       "title": "今日のアリアン",
