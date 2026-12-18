@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://sokomin.github.io/RS-RSS/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-18T02:29:49.877Z</updated>
+    <updated>2026-12-18T08:45:34.994Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://sokomin.github.io/RS-RSS/index.html"/>
     <link rel="self" href="https://sokomin.github.io/RS-RSS/feed.atom"/>
@@ -349,16 +349,6 @@
         <summary type="html"><![CDATA[​既にLv2000になっている知識マスケなので今更ではありますが非規格武器を作成してみました。OPが適当なのは、賢者抽出をやりたくないので仕方ないのよｗ（BFOPも後でやり直します）解放変換については、知識限界...]]></summary>
         <author>
             <name>雷神の弓</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[(つ∀-)ｵﾔｽﾐｰ。]]></title>
-        <id>https://medaka1985.fc2.net/blog-entry-1612.html</id>
-        <link href="https://medaka1985.fc2.net/blog-entry-1612.html"/>
-        <updated>2026-11-18T16:42:22.000Z</updated>
-        <summary type="html"><![CDATA[こんばんは。今更UMUドロップ画像(笑)。満点大当たり(^^♪。これは当たりでは…？いつも読んで頂き、誠にありがとうございます。]]></summary>
-        <author>
-            <name>medaka1985</name>
         </author>
     </entry>
     <entry>
