@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://sokomin.github.io/RS-RSS/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-19T04:37:57.473Z</updated>
+    <updated>2026-12-19T10:19:38.275Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://sokomin.github.io/RS-RSS/index.html"/>
     <link rel="self" href="https://sokomin.github.io/RS-RSS/feed.atom"/>
@@ -318,15 +318,6 @@
         <id>https://www.youtube.com/watch?v=lg7FZBuvRk8</id>
         <link href="https://www.youtube.com/watch?v=lg7FZBuvRk8"/>
         <updated>2026-11-21T09:37:16.000Z</updated>
-        <author>
-            <name>ロイ4世</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【REDSTONE】レッドストーン　ロイ日記　パート７５]]></title>
-        <id>https://www.youtube.com/watch?v=ydoLZk-VVb4</id>
-        <link href="https://www.youtube.com/watch?v=ydoLZk-VVb4"/>
-        <updated>2026-11-19T18:57:45.000Z</updated>
         <author>
             <name>ロイ4世</name>
         </author>
