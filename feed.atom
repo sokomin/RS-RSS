@@ -2,10 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://sokomin.github.io/RS-RSS/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-20T07:04:39.159Z</updated>
+    <updated>2026-12-20T13:33:08.054Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://sokomin.github.io/RS-RSS/index.html"/>
     <link rel="self" href="https://sokomin.github.io/RS-RSS/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[豪快キャプテンさんおめでとう！]]></title>
+        <id>https://medaka1985.fc2.net/blog-entry-1629.html</id>
+        <link href="https://medaka1985.fc2.net/blog-entry-1629.html"/>
+        <updated>2026-12-20T13:24:21.000Z</updated>
+        <summary type="html"><![CDATA[こんばんは。メインシーフ、1934Lv達成です(*'▽')。いつも読んで頂き、誠にありがとうございます。]]></summary>
+        <author>
+            <name>medaka1985</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[M-1グランプリ。]]></title>
+        <id>https://medaka1985.fc2.net/blog-entry-1628.html</id>
+        <link href="https://medaka1985.fc2.net/blog-entry-1628.html"/>
+        <updated>2026-12-20T07:14:07.000Z</updated>
+        <summary type="html"><![CDATA[こんばんは。大当たり！装備の更新です。実は…WJも…！メインシーフ、1933Lv達成です(*'▽')。いつも読んで頂き、誠にありがとうございます。]]></summary>
+        <author>
+            <name>medaka1985</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[もう少しで、運命の向こう(行こう)。]]></title>
         <id>https://medaka1985.fc2.net/blog-entry-1627.html</id>
