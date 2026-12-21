@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://sokomin.github.io/RS-RSS/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-21T16:48:04.128Z</updated>
+    <updated>2026-12-21T23:29:23.736Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://sokomin.github.io/RS-RSS/index.html"/>
     <link rel="self" href="https://sokomin.github.io/RS-RSS/feed.atom"/>
@@ -332,15 +332,6 @@
         <summary type="html"><![CDATA[先日痛めた体は段々良くなりました動かすと若干痛みますが頑張りますこんにちは　ミツリンです]]></summary>
         <author>
             <name>ミツリン</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【REDSTONE】レッドストーン　ロイ日記　パート７７]]></title>
-        <id>https://www.youtube.com/watch?v=nio1isJEDcU</id>
-        <link href="https://www.youtube.com/watch?v=nio1isJEDcU"/>
-        <updated>2026-11-22T06:31:42.000Z</updated>
-        <author>
-            <name>ロイ4世</name>
         </author>
     </entry>
     <entry>
