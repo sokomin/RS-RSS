@@ -2,10 +2,63 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://sokomin.github.io/RS-RSS/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-22T04:11:46.304Z</updated>
+    <updated>2026-12-22T11:47:53.267Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://sokomin.github.io/RS-RSS/index.html"/>
     <link rel="self" href="https://sokomin.github.io/RS-RSS/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[VIVANT着手。]]></title>
+        <id>https://medaka1985.fc2.net/blog-entry-1630.html</id>
+        <link href="https://medaka1985.fc2.net/blog-entry-1630.html"/>
+        <updated>2026-12-22T08:53:29.000Z</updated>
+        <summary type="html"><![CDATA[こんばんは。メインシーフ、1944Lv達成です(*'▽')。いつも読んで頂き、誠にありがとうございます。]]></summary>
+        <author>
+            <name>medaka1985</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[水土サマナーのすすめ]]></title>
+        <id>hatenablog://entry/14729835035358868789</id>
+        <link href="https://no55555.hatenablog.com/entry/2026/12/22/171148"/>
+        <updated>2026-12-22T08:11:48.000Z</updated>
+        <summary type="html"><![CDATA[(V)o￥o(V)
+ 
+　今年もあと少しで終わりとなりました。来年も赤石はアップデートとかあるみたいなので楽しみですね。
+　そんな赤石ですが、新しく始めるならどのキャラクターがいいかなぁと悩むことも多いと思います。キャラクターによって性能が違いますし、物理職なのか知識職なのかの違いもありますよね。強くするとなった時にゲーム内外でどれくらいお金がかかるかとかも考える必要もあるかもしれません。
+　そこで、ブログ主は水土サマナーを最近はオススメしていきたいと考えています。サマナー関連のことがメインのブログなのでサマナーをオススメするのは当然と言えば当然ですが、それを抜きにしてもオススメできる理由があるので今回はそんな水土サマナーのおすすめポイントや装備構成とかを書いていこうかと思います。
+水土サマナーについて
+使う召喚獣
+覚醒と使用する主なスキル
+おすすめポイント
+①本体は攻撃を受けにくい
+②装備が貧弱でも戦える
+③魔法強打型がとってもやりやすい
+装備について
+ステータス
+クリーチャーパッシブ
+図案書
+各部位の候補
+まとめ
+水土サマナーについて
+　このブログを読んでる人はもう何度も見たであろう水土サマナーについてまずは簡単に説明します。前の記事探すの大変だからねしょうがないね。他のスキルも気になるという方は過去に全スキルを簡単にまとめた記事もあるのでそちらを読んでもらえればいいかもしれません。
+
+使う召喚獣
+　水土サマナーで使用するのは水属性スキルを扱うスウェルファーと土属性を扱うヘッジャーです。どちらも通常攻撃は単体攻撃で、特殊攻撃が発動すると範囲攻撃を行います。物理攻撃スキルはありません。
+　召喚獣の最終的なステータスは、召喚獣それぞれが持っている基本的なステータスにサマナー本体の各ステータスが召喚獣のステータスに直接加算されます。したがって、本体のステータスも重要というわけ…]]></summary>
+        <author>
+            <name>曇りのち晴れ４８日</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ハイブリスタンプ戦士]]></title>
+        <id>https://plaza.rakuten.co.jp/motoshihu/diary/202612220000/</id>
+        <link href="https://plaza.rakuten.co.jp/motoshihu/diary/202612220000/"/>
+        <updated>2026-12-22T06:17:49.000Z</updated>
+        <summary type="html"><![CDATA[↑この変なフロントラインを活用するためだけに、放置していた剣士をハイブリスタンプ戦士として復活させました！魔法弱化、風弱化を120％にして、物理強打率も100％にしています。普通のハイブリスタンプ戦士はダ...]]></summary>
+        <author>
+            <name>雷神の弓</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[2026年12月アップデート　【位相ボスラリカ、冬イベント等】]]></title>
         <id>https://mitsurin32.blog.fc2.com/blog-entry-987.html</id>

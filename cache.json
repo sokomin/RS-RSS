@@ -181,6 +181,16 @@
       "siteUrl": "https://plaza.rakuten.co.jp/motoshihu/",
       "articles": [
         {
+          "id": "https://plaza.rakuten.co.jp/motoshihu/diary/202612220000/",
+          "author": "雷神の弓",
+          "description": "↑この変なフロントラインを活用するためだけに、放置していた剣士をハイブリスタンプ戦士として復活させました！魔法弱化、風弱化を120％にして、物理強打率も100％にしています。普通のハイブリスタンプ戦士はダ...",
+          "link": "https://plaza.rakuten.co.jp/motoshihu/diary/202612220000/",
+          "publishedOn": "2026-12-22T06:17:49.000Z",
+          "wordCount": 2443,
+          "title": "ハイブリスタンプ戦士",
+          "imageUrl": "https://image.space.rakuten.co.jp/d/strg/ctrl/9/f21bb81e10636b9c1c7f8a045f47c5a03df9e4d8.73.9.9.3.png"
+        },
+        {
           "id": "https://plaza.rakuten.co.jp/motoshihu/diary/202612070000/",
           "author": "雷神の弓",
           "description": "先週、魔法強打率7％が２回も付いた血の渇きは武器最大+26でフィニッシュとなりました。本当は物理限界3％↑を付けたかったのですが、他部位に付けたどの武器最大よりも+26は数値が良いので、血の渇きはこのままに...",
@@ -741,7 +751,23 @@
       "title": "曇りのち晴れ４８日",
       "feedUrl": "https://no55555.hatenablog.com/rss",
       "siteUrl": "https://no55555.hatenablog.com/",
-      "articles": []
+      "articles": [
+        {
+          "id": "hatenablog://entry/14729835035358868789",
+          "author": null,
+          "description": "(V)o￥o(V)\n \n　今年もあと少しで終わりとなりました。来年も赤石はアップデートとかあるみたいなので楽しみですね。\n　そんな赤石ですが、新しく始めるならどのキャラクターがいいかなぁと悩むことも多いと思います。キャラクターによって性能が違いますし、物理職なのか知識職なのかの違いもありますよね。強くするとなった時にゲーム内外でどれくらいお金がかかるかとかも考える必要もあるかもしれません。\n　そこで、ブログ主は水土サマナーを最近はオススメしていきたいと考えています。サマナー関連のことがメインのブログなのでサマナーをオススメするのは当然と言えば当然ですが、それを抜きにしてもオススメできる理由があるので今回はそんな水土サマナーのおすすめポイントや装備構成とかを書いていこうかと思います。\n水土サマナーについて\n使う召喚獣\n覚醒と使用する主なスキル\nおすすめポイント\n①本体は攻撃を受けにくい\n②装備が貧弱でも戦える\n③魔法強打型がとってもやりやすい\n装備について\nステータス\nクリーチャーパッシブ\n図案書\n各部位の候補\nまとめ\n水土サマナーについて\n　このブログを読んでる人はもう何度も見たであろう水土サマナーについてまずは簡単に説明します。前の記事探すの大変だからねしょうがないね。他のスキルも気になるという方は過去に全スキルを簡単にまとめた記事もあるのでそちらを読んでもらえればいいかもしれません。\n\n使う召喚獣\n　水土サマナーで使用するのは水属性スキルを扱うスウェルファーと土属性を扱うヘッジャーです。どちらも通常攻撃は単体攻撃で、特殊攻撃が発動すると範囲攻撃を行います。物理攻撃スキルはありません。\n　召喚獣の最終的なステータスは、召喚獣それぞれが持っている基本的なステータスにサマナー本体の各ステータスが召喚獣のステータスに直接加算されます。したがって、本体のステータスも重要というわけ…",
+          "link": "https://no55555.hatenablog.com/entry/2026/12/22/171148",
+          "publishedOn": "2026-12-22T08:11:48.000Z",
+          "wordCount": 472,
+          "title": "水土サマナーのすすめ",
+          "enclosure": {
+            "url": "https://ogimage.blog.st-hatena.com/10328749687208070400/14729835035358868789/1797927549",
+            "type": "image/png",
+            "length": "0"
+          },
+          "imageUrl": "https://ogimage.blog.st-hatena.com/10328749687208070400/14729835035358868789/1797927549"
+        }
+      ]
     },
     {
       "title": "暗黒魔神眼のRS日記",
@@ -754,6 +780,16 @@
       "feedUrl": "https://medaka1985.fc2.net/?xml",
       "siteUrl": "https://medaka1985.fc2.net/",
       "articles": [
+        {
+          "id": "https://medaka1985.fc2.net/blog-entry-1630.html",
+          "author": "medaka1985",
+          "description": "こんばんは。メインシーフ、1944Lv達成です(*'▽')。いつも読んで頂き、誠にありがとうございます。",
+          "link": "https://medaka1985.fc2.net/blog-entry-1630.html",
+          "publishedOn": "2026-12-22T08:53:29.000Z",
+          "wordCount": 1112,
+          "title": "VIVANT着手。",
+          "imageUrl": "https://blog-imgs-189.fc2.com/m/e/d/medaka1985/1944Lv.png"
+        },
         {
           "id": "https://medaka1985.fc2.net/blog-entry-1629.html",
           "author": "medaka1985",
