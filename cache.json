@@ -138,16 +138,6 @@
           "wordCount": null,
           "title": "【AION2】流行りのMMORPGやるパート１",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=fDtfo3ubKu4",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=fDtfo3ubKu4",
-          "publishedOn": "2026-11-26T09:57:06.000Z",
-          "wordCount": null,
-          "title": "【REDSTONE】レッドストーン　ロイ日記　パート７８",
-          "imageUrl": null
         }
       ]
     },
@@ -759,6 +749,16 @@
       "feedUrl": "https://medaka1985.fc2.net/?xml",
       "siteUrl": "https://medaka1985.fc2.net/",
       "articles": [
+        {
+          "id": "https://medaka1985.fc2.net/blog-entry-1633.html",
+          "author": "medaka1985",
+          "description": "こんばんは。濃厚魚介つけ麺です。いつも読んで頂き、誠にありがとうございます。",
+          "link": "https://medaka1985.fc2.net/blog-entry-1633.html",
+          "publishedOn": "2026-12-25T14:59:00.000Z",
+          "wordCount": null,
+          "title": "永井先生のグルメ。",
+          "imageUrl": null
+        },
         {
           "id": "https://medaka1985.fc2.net/blog-entry-1632.html",
           "author": "medaka1985",
