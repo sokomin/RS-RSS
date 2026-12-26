@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://sokomin.github.io/RS-RSS/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-26T03:21:28.841Z</updated>
+    <updated>2026-12-26T10:36:22.663Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://sokomin.github.io/RS-RSS/index.html"/>
     <link rel="self" href="https://sokomin.github.io/RS-RSS/feed.atom"/>
@@ -326,15 +326,6 @@
         <summary type="html"><![CDATA[​弓コスのソケットを変換して、デュアルクレストを付けてみました。もちろん赤3・紫2が良かったのですが、強打率的に赤クレストは2つで十分なので、赤2・紫2・他ゴミで妥協しました。（変換6回目で終わり）ちなみ...]]></summary>
         <author>
             <name>雷神の弓</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【REDSTONE】レッドストーン　ロイ日記　パート７８]]></title>
-        <id>https://www.youtube.com/watch?v=fDtfo3ubKu4</id>
-        <link href="https://www.youtube.com/watch?v=fDtfo3ubKu4"/>
-        <updated>2026-11-26T16:16:53.000Z</updated>
-        <author>
-            <name>ロイ4世</name>
         </author>
     </entry>
     <entry>
