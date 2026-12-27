@@ -927,6 +927,33 @@
       "feedUrl": "https://rstenshin.wixsite.com/tenshin/blog-feed.xml",
       "siteUrl": "https://rstenshin.wixsite.com/tenshin/blog",
       "articles": []
+    },
+    {
+      "title": "4Gamer.net − RED STONE",
+      "feedUrl": "https://www.4gamer.net/games/018/G001877/contents.xml",
+      "siteUrl": "https://www.4gamer.net/",
+      "articles": [
+        {
+          "id": "https://www.4gamer.net/games/018/G001877/20261216028/",
+          "author": null,
+          "description": "2005年のサービス開始から多くのプレイヤーに愛され，2027年2月に22周年を迎えるMMORPG「REDSTONE」。かつて“やぶドーナツ”や“蟹秘密”に熱中した元プレイヤーに向け，運営移管後のアカウント復旧手順から，わずか2時間でLv700超えを達成した驚きの育成緩和，そしてLv1250から広がる多彩なエンドコンテンツまで，現在の本作の魅力を徹底レポートする。",
+          "link": "https://www.4gamer.net/games/018/G001877/20261216028/",
+          "publishedOn": "2026-12-25T08:00:00.000Z",
+          "wordCount": 8407,
+          "title": "かつての苦労が嘘のよう!? わずか2時間でLv700超えも可能な「RED STONE」の現在を覗いてみたら，復帰勢に優しすぎる世界になっていた【PR】",
+          "imageUrl": "https://www.4gamer.net/games/018/G001877/20261216028/SS/036.jpg"
+        },
+        {
+          "id": "https://www.4gamer.net/games/018/G001877/20261215024/",
+          "author": null,
+          "description": "PCMMORPG「REDSTONE」でキャラクターを育てていると，レベルや装備だけでなく，職業やスキルの特性まで考え込むようになる。狩りに適した装備を探す過程も，ギルド戦や攻城戦に備えて育成する過程も，この作品の楽しみ方だ。キャラクターバランスとPvPを立て直すための\"土台づくり\"。2027年の開発方針を読み解きます。",
+          "link": "https://www.4gamer.net/games/018/G001877/20261215024/",
+          "publishedOn": "2026-12-25T03:00:00.000Z",
+          "wordCount": 8034,
+          "title": "20年以上続くMMORPG「RED STONE」，戦闘システムを根幹から見直しへ。キャラクターバランスとPvPの調整に，新コンテンツの投下も【PR】",
+          "imageUrl": "https://www.4gamer.net/games/018/G001877/20261215024/SS/002.jpg"
+        }
+      ]
     }
   ],
   "cliVersion": "1.15.1"
