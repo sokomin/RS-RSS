@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://sokomin.github.io/RS-RSS/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-26T20:29:08.240Z</updated>
+    <updated>2026-12-27T00:00:54.729Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://sokomin.github.io/RS-RSS/index.html"/>
     <link rel="self" href="https://sokomin.github.io/RS-RSS/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[【ゲーム全般】近況]]></title>
+        <id>http://amakusa46.blog34.fc2.com/blog-entry-1174.html</id>
+        <link href="http://amakusa46.blog34.fc2.com/blog-entry-1174.html"/>
+        <updated>2026-12-26T23:45:40.000Z</updated>
+        <summary type="html"><![CDATA[11月から単身赴任していてゲーム三昧可能にも関わらず、ゲーム熱が冷めておりあまりヤル気が起きない。正式リリースしたPOE2を少し触る程度で満足してしまい、がっつりやり込むだけの熱意が湧いてこない。単身赴任だからか？と、単身赴任中の休日はリアル麻雀で時間を潰していたが、長めの年末年始休みで岡山に帰ってきてからも症状は変わらず。これは、加齢から来るものなのか？お爺ちゃんになって、ゲームに興味が湧かなくなった]]></summary>
+        <author>
+            <name>JEFRY</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[永井先生のグルメ。]]></title>
         <id>https://medaka1985.fc2.net/blog-entry-1633.html</id>
