@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://sokomin.github.io/RS-RSS/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-29T12:09:17.738Z</updated>
+    <updated>2026-12-29T20:09:50.592Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://sokomin.github.io/RS-RSS/index.html"/>
     <link rel="self" href="https://sokomin.github.io/RS-RSS/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[フェーズストーン15万ブッパ！]]></title>
+        <id>https://medaka1985.fc2.net/blog-entry-1636.html</id>
+        <link href="https://medaka1985.fc2.net/blog-entry-1636.html"/>
+        <updated>2026-12-29T08:10:00.000Z</updated>
+        <summary type="html"><![CDATA[こんばんは。強打ダメージ250%にするにはプレーンストーンLv20にする必要があると思ってた結果↓プレーンストーンオーバーキルｗｗ15万円(正確には17万)が吹っ飛びました！いつも読んで頂き、誠にありがとうございます。]]></summary>
+        <author>
+            <name>medaka1985</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[THE イロモネア。]]></title>
         <id>https://medaka1985.fc2.net/blog-entry-1635.html</id>
@@ -337,16 +347,6 @@
         <summary type="html"><![CDATA[NPC称号を新規にいくつか貼付けして、天上代行をお願いして増幅を頑張りました。※狩り用の装備については、NPC称号の増幅は最大の一歩手前までで十分だと考えています。だって成功率5％を引こうとするのはコスパ...]]></summary>
         <author>
             <name>雷神の弓</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[宿命。]]></title>
-        <id>https://medaka1985.fc2.net/blog-entry-1618.html</id>
-        <link href="https://medaka1985.fc2.net/blog-entry-1618.html"/>
-        <updated>2026-11-29T17:40:11.000Z</updated>
-        <summary type="html"><![CDATA[こんばんは。UMUドロップです。熱い！メインシーフ、1930Lv突破です(*'▽')。いつも読んで頂き、誠にありがとうございます。]]></summary>
-        <author>
-            <name>medaka1985</name>
         </author>
     </entry>
     <entry>

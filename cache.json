@@ -730,6 +730,16 @@
       "siteUrl": "https://medaka1985.fc2.net/",
       "articles": [
         {
+          "id": "https://medaka1985.fc2.net/blog-entry-1636.html",
+          "author": "medaka1985",
+          "description": "こんばんは。強打ダメージ250%にするにはプレーンストーンLv20にする必要があると思ってた結果↓プレーンストーンオーバーキルｗｗ15万円(正確には17万)が吹っ飛びました！いつも読んで頂き、誠にありがとうございます。",
+          "link": "https://medaka1985.fc2.net/blog-entry-1636.html",
+          "publishedOn": "2026-12-29T08:10:00.000Z",
+          "wordCount": null,
+          "title": "フェーズストーン15万ブッパ！",
+          "imageUrl": null
+        },
+        {
           "id": "https://medaka1985.fc2.net/blog-entry-1635.html",
           "author": "medaka1985",
           "description": "こんばんは。頼むよ～！アウト～。いつも読んで頂き、誠にありがとうございます。",
@@ -897,16 +907,6 @@
           "publishedOn": "2026-12-02T15:46:26.000Z",
           "wordCount": null,
           "title": "位相狩り。",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medaka1985.fc2.net/blog-entry-1618.html",
-          "author": "medaka1985",
-          "description": "こんばんは。UMUドロップです。熱い！メインシーフ、1930Lv突破です(*'▽')。いつも読んで頂き、誠にありがとうございます。",
-          "link": "https://medaka1985.fc2.net/blog-entry-1618.html",
-          "publishedOn": "2026-11-29T17:40:11.000Z",
-          "wordCount": null,
-          "title": "宿命。",
           "imageUrl": null
         }
       ]
