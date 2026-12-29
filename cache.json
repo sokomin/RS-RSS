@@ -56,16 +56,6 @@
           "wordCount": 668,
           "title": "超越スキルと欲張りレビットクリスタルについて",
           "imageUrl": null
-        },
-        {
-          "id": "https://mitsurin32.blog.fc2.com/blog-entry-984.html",
-          "author": "ミツリン",
-          "description": "通販サイトでブラックフライデーとかスーパーセールとかをやっていたのでいくつか購入しておきました届くのが楽しみですこんにちは　ミツリンです",
-          "link": "https://mitsurin32.blog.fc2.com/blog-entry-984.html",
-          "publishedOn": "2026-11-29T15:00:00.000Z",
-          "wordCount": 667,
-          "title": "経験値3倍を経て",
-          "imageUrl": null
         }
       ]
     },
@@ -749,6 +739,16 @@
       "feedUrl": "https://medaka1985.fc2.net/?xml",
       "siteUrl": "https://medaka1985.fc2.net/",
       "articles": [
+        {
+          "id": "https://medaka1985.fc2.net/blog-entry-1635.html",
+          "author": "medaka1985",
+          "description": "こんばんは。頼むよ～！アウト～。いつも読んで頂き、誠にありがとうございます。",
+          "link": "https://medaka1985.fc2.net/blog-entry-1635.html",
+          "publishedOn": "2026-12-28T22:27:58.000Z",
+          "wordCount": null,
+          "title": "THE イロモネア。",
+          "imageUrl": null
+        },
         {
           "id": "https://medaka1985.fc2.net/blog-entry-1634.html",
           "author": "medaka1985",

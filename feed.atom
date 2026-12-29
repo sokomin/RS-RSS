@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://sokomin.github.io/RS-RSS/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-28T21:08:34.578Z</updated>
+    <updated>2026-12-29T03:46:37.259Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://sokomin.github.io/RS-RSS/index.html"/>
     <link rel="self" href="https://sokomin.github.io/RS-RSS/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[THE イロモネア。]]></title>
+        <id>https://medaka1985.fc2.net/blog-entry-1635.html</id>
+        <link href="https://medaka1985.fc2.net/blog-entry-1635.html"/>
+        <updated>2026-12-28T22:27:58.000Z</updated>
+        <summary type="html"><![CDATA[こんばんは。頼むよ～！アウト～。いつも読んで頂き、誠にありがとうございます。]]></summary>
+        <author>
+            <name>medaka1985</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[ラリカに挑戦　　【　感電付与まとめ　】]]></title>
         <id>https://mitsurin32.blog.fc2.com/blog-entry-988.html</id>
@@ -347,16 +357,6 @@
         <summary type="html"><![CDATA[​​​​血の渇きに知識系の良OP付くのやめろ・・・使い道ないだろ・・・ﾃﾒｪ・・・ﾏｼﾞでいい加減にしないと・・・このｸｿｹﾞｰが・・・ｺ・・ｺﾛｓ・・ｺﾛｯｻｽ!!!!!許します！！！！！！！！]]></summary>
         <author>
             <name>雷神の弓</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[経験値3倍を経て]]></title>
-        <id>https://mitsurin32.blog.fc2.com/blog-entry-984.html</id>
-        <link href="https://mitsurin32.blog.fc2.com/blog-entry-984.html"/>
-        <updated>2026-11-29T15:00:00.000Z</updated>
-        <summary type="html"><![CDATA[通販サイトでブラックフライデーとかスーパーセールとかをやっていたのでいくつか購入しておきました届くのが楽しみですこんにちは　ミツリンです]]></summary>
-        <author>
-            <name>ミツリン</name>
         </author>
     </entry>
     <entry>
