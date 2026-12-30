@@ -101,6 +101,16 @@
       "siteUrl": "https://intothe.info",
       "articles": [
         {
+          "id": "https://intothe.info/?p=4002",
+          "author": "marsborn",
+          "description": "生活と政治は地続きだ。雇用環境、物価や金利、税金、公共サービス、自由と権利、戦争と平和。日常生活のあらゆる要素は政治と深く結び付いている。 どうにもその機能不全が度を越しているこの1年ほどは、嫌でも政治的トピックにアンテナが向きがちだった。なのでそんな中から、幾つかの話題を年の瀬に振り返ってみた。 1. 戦後80年に寄せて...",
+          "link": "https://intothe.info/miscellaneous/2026-2/",
+          "publishedOn": "2026-12-29T20:18:14.000Z",
+          "wordCount": 1670,
+          "title": "2026-2",
+          "imageUrl": null
+        },
+        {
           "id": "https://intothe.info/?p=3943",
           "author": "marsborn",
           "description": "日本が今かつてないスピードで｢戦争ができる国｣へと舵を切ろうとしているという現実を、果たして日本人の何割くらいが直視しているのだろうか。 政策ベースでみても、高市政権発足から約1年、既にやったこととして、 ・防衛費のGDP比2%の前倒し達成・殺傷能力のある武器の輸出の原則解禁・国家情報局の発足・安保3文書改定の前倒しと有識者会議の設置 やろうとしていることとしては、...",
@@ -188,16 +198,6 @@
           "wordCount": 2489,
           "title": "ほわちゃ～",
           "imageUrl": "https://image.space.rakuten.co.jp/d/strg/ctrl/9/4c0027b767481ae81fe0472f3fb60acdeb9350c7.73.9.9.3.png"
-        },
-        {
-          "id": "https://plaza.rakuten.co.jp/motoshihu/diary/202612010000/",
-          "author": "雷神の弓",
-          "description": "NPC称号を新規にいくつか貼付けして、天上代行をお願いして増幅を頑張りました。※狩り用の装備については、NPC称号の増幅は最大の一歩手前までで十分だと考えています。だって成功率5％を引こうとするのはコスパ...",
-          "link": "https://plaza.rakuten.co.jp/motoshihu/diary/202612010000/",
-          "publishedOn": "2026-11-30T16:32:44.000Z",
-          "wordCount": 2514,
-          "title": "NPC称号を貼付けたり増幅したり",
-          "imageUrl": "https://image.space.rakuten.co.jp/d/strg/ctrl/9/856b72954aa55e7e61c5b36aafc4dc76d8aaee24.73.9.9.3.png"
         }
       ]
     },
@@ -729,6 +729,16 @@
       "feedUrl": "https://medaka1985.fc2.net/?xml",
       "siteUrl": "https://medaka1985.fc2.net/",
       "articles": [
+        {
+          "id": "https://medaka1985.fc2.net/blog-entry-1637.html",
+          "author": "medaka1985",
+          "description": "こんばんは。チャレンジ！ｷﾀ━━━━(ﾟ∀ﾟ)━━━━!!恒例の。おっしゃ！メインシーフ、1958Lv達成です(*'▽')。いつも読んで頂き、誠にありがとうございます。",
+          "link": "https://medaka1985.fc2.net/blog-entry-1637.html",
+          "publishedOn": "2026-12-30T07:59:26.000Z",
+          "wordCount": null,
+          "title": "異次元。",
+          "imageUrl": null
+        },
         {
           "id": "https://medaka1985.fc2.net/blog-entry-1636.html",
           "author": "medaka1985",
