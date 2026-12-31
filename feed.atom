@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://sokomin.github.io/RS-RSS/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-30T22:28:23.937Z</updated>
+    <updated>2026-12-31T03:03:00.622Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://sokomin.github.io/RS-RSS/index.html"/>
     <link rel="self" href="https://sokomin.github.io/RS-RSS/feed.atom"/>
@@ -377,16 +377,6 @@
         <summary type="html"><![CDATA[​NPC称号を新規にいくつか貼付けして、天上代行をお願いして増幅を頑張りました。※狩り用の装備については、NPC称号の増幅は最大の一歩手前までで十分だと考えています。だって成功率5％を引こうとするのはコスパ...]]></summary>
         <author>
             <name>雷神の弓</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[2026-1]]></title>
-        <id>https://intothe.info/?p=3943</id>
-        <link href="https://intothe.info/miscellaneous/2026-1/"/>
-        <updated>2026-12-01T14:44:37.000Z</updated>
-        <summary type="html"><![CDATA[日本が今かつてないスピードで｢戦争ができる国｣へと舵を切ろうとしているという現実を、果たして日本人の何割くらいが直視しているのだろうか。 政策ベースでみても、高市政権発足から約1年、既にやったこととして、 ・防衛費のGDP比2%の前倒し達成・殺傷能力のある武器の輸出の原則解禁・国家情報局の発足・安保3文書改定の前倒しと有識者会議の設置 やろうとしていることとしては、...]]></summary>
-        <author>
-            <name>marsborn</name>
         </author>
     </entry>
     <entry>
