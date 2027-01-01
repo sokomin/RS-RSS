@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://sokomin.github.io/RS-RSS/index.html</id>
     <title>osmos::feed</title>
-    <updated>2027-01-01T07:16:44.175Z</updated>
+    <updated>2027-01-01T15:54:58.298Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://sokomin.github.io/RS-RSS/index.html"/>
     <link rel="self" href="https://sokomin.github.io/RS-RSS/feed.atom"/>
@@ -347,16 +347,6 @@
         <summary type="html"><![CDATA[こんばんは。いちごパフェさん、こんにちは。興隆寺にて。わんわんお！いつも読んで頂き、誠にありがとうございます。]]></summary>
         <author>
             <name>medaka1985</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ほわちゃ～]]></title>
-        <id>https://plaza.rakuten.co.jp/motoshihu/diary/202612030000/</id>
-        <link href="https://plaza.rakuten.co.jp/motoshihu/diary/202612030000/"/>
-        <updated>2026-12-03T03:46:03.000Z</updated>
-        <summary type="html"><![CDATA[超サイヤ人になって戦いました。]]></summary>
-        <author>
-            <name>雷神の弓</name>
         </author>
     </entry>
     <entry>
