@@ -2,10 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://sokomin.github.io/RS-RSS/index.html</id>
     <title>osmos::feed</title>
-    <updated>2027-01-01T15:54:58.298Z</updated>
+    <updated>2027-01-01T22:01:01.027Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://sokomin.github.io/RS-RSS/index.html"/>
     <link rel="self" href="https://sokomin.github.io/RS-RSS/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[ﾌｪｰｽﾞｽﾄｰﾝ無課金霊術で位相兵をｻｸｻｸ狩る方法]]></title>
+        <id>https://plaza.rakuten.co.jp/motoshihu/diary/202701020000/</id>
+        <link href="https://plaza.rakuten.co.jp/motoshihu/diary/202701020000/"/>
+        <updated>2027-01-01T20:00:07.000Z</updated>
+        <summary type="html"><![CDATA[​位相兵を狩るためには”フェーズ古龍を合計7～8万円課金する必要がある”とよく言われていますが、今回はフェーズストーン無課金の霊術師でも位相兵をサクサク狩る方法を紹介したいと思います。最初に言っておきま...]]></summary>
+        <author>
+            <name>雷神の弓</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[福ぶくロトBOX。]]></title>
+        <id>https://medaka1985.fc2.net/blog-entry-1639.html</id>
+        <link href="https://medaka1985.fc2.net/blog-entry-1639.html"/>
+        <updated>2027-01-01T16:35:02.000Z</updated>
+        <summary type="html"><![CDATA[こんばんは。40500GEMを買います。Dreamからラジュジュアリー…だと！？(・∀・)ｲｲﾈ!!メインシーフ、1983Lv達成です(*'▽')。いつも読んで頂き、誠にありがとうございます。]]></summary>
+        <author>
+            <name>medaka1985</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[なんか]]></title>
         <id>http://frogkigurumi.blog59.fc2.com/blog-entry-1334.html</id>
